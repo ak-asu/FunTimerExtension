@@ -9,6 +9,20 @@ A Manifest V3 Chrome/Edge browser extension that schedules timed animations — 
 
 ---
 
+## Screenshots
+
+| Configuration tab (filled) | Timers tab (populated) |
+|:---:|:---:|
+| ![Config filled in](screenshots/02-config-filled.png) | ![Timers list with three scheduled timers](screenshots/03-timers-populated.png) |
+
+**Animations firing on a page** (overlay injected by the content script — page remains fully interactive):
+
+| Balloons animation | Rockets animation |
+|:---:|:---:|
+| ![Balloon overlay mid-flight](screenshots/06-animation-balloons.png) | ![Rocket overlay mid-flight](screenshots/07-animation-rockets.png) |
+
+---
+
 ## Overview
 
 Fun Timer Extension lets you configure a named timer that fires at a specific date and time, then overlays a full-screen balloon or rocket animation on the active tab — or every open tab simultaneously. Timers persist across browser restarts via `chrome.storage` and `chrome.alarms`, and can be set to repeat. It is useful as a productivity nudge, a prank, or a scheduled visual reminder.
